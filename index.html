@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>PAE Owner Notifications · PAE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#15263d;background:linear-gradient(#e8f3ff,#f9fbfe 390px);font:17px/1.6 system-ui,sans-serif;min-height:100vh}
+main,nav{max-width:700px;margin:auto;padding:0 24px}
+main{padding-top:clamp(52px,10vw,100px)}
+strong{font-size:14px;color:#12559a}
+strong::before{content:"";display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:#008360}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.06;letter-spacing:-.045em;margin:16px 0 24px}
+h2{font-size:22px;letter-spacing:-.025em;margin:32px 0 8px}
+p{margin:0 0 18px;color:#34475d}
+.lede{font-size:22px;line-height:1.42}
+.note{border-left:3px solid #008360;padding-left:16px;margin:32px 0}
+a{color:#12559a;text-underline-offset:4px}
+nav{padding-block:30px 48px;display:flex;flex-wrap:wrap;gap:12px 24px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<strong>Private monitoring</strong>
+<h1>PAE Owner Notifications</h1>
+<p class="lede">A personal utility that sends a short email when an owner-approved device check needs attention.</p>
+<h2>How it works</h2>
+<p>The owner configures a notification address and authorizes a dedicated sender through Google. The app uses Gmail’s send-only permission for test notices and approved alerts, such as a disk-space warning. Sending can work while the owner is signed out.</p>
+<h2>Optional review</h2>
+<p>The sender can send itself a brief, redacted report for private, advisory review in ChatGPT. That review uses a separate connection. The sending utility has no mailbox-reading permission.</p>
+<p class="note">For the owner’s use only. This information site has no sign-in or enrollment form.</p>
+</main>
+<nav aria-label="Information"><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+</body>
+</html>
